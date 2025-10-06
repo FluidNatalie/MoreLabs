@@ -1,0 +1,9 @@
+{
+    "name": "MoreLabs",
+    "version": "0.0.1",
+    "factorio_version": "2.0",
+    "title": "MORE LABS",
+    "author": "FluidNatalie",
+    "description": "PreReleaseBuild",
+    "dependencies": ["base", "space-age"]
+  }
